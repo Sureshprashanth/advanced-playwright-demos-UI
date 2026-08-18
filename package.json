@@ -1,0 +1,35 @@
+{
+  "name": "advanced-playwright-demos",
+  "version": "1.0.0",
+  "description": "Advanced Playwright demonstrations: visual regression, API testing, performance, and more",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:visual": "playwright test visual",
+    "test:api": "playwright test api",
+    "test:performance": "playwright test performance",
+    "test:multi-browser": "playwright test cross-browser",
+    "test:report": "playwright show-report",
+    "codegen": "playwright codegen https://practicetestautomation.com",
+    "trace": "playwright show-trace"
+  },
+  "keywords": [
+    "playwright",
+    "visual-regression",
+    "api-testing",
+    "performance-testing",
+    "e2e",
+    "typescript"
+  ],
+  "author": "Sureshprashanth",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
